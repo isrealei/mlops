@@ -6,8 +6,7 @@ mlartifacts/
 
 # C extensions
 *.so
-data/
-*.csv
+
 # Distribution / packaging
 .Python
 build/
